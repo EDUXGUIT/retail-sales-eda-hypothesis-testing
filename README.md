@@ -2,9 +2,8 @@
 
 Repositório desenvolvido para o Desafio 2 da Trilha de Ciência de Dados. O projeto realiza uma análise exploratória completa sobre o fluxo de vendas de uma loja de varejo, desde a limpeza de dados brutos até a validação estatística por meio de teste de hipótese.
 
-## Equipe
-* Carlos Eduardo Costa Mendonça
-* [Nome do(a) Integrante 2]
+## Autor
+* **Carlos Eduardo Costa Mendonça** — Desenvolvimento integral (preparação dos dados, análise exploratória, visualizações e teste de hipótese)
 
 ## Estrutura do Repositório
 * `dados/vendas_loja.csv`: Base de dados original utilizada na investigação (mantida intacta sem alterações).
